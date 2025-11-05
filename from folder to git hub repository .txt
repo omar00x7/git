@@ -1,0 +1,15 @@
+for future changes ----->
+ git add .
+git commit -m "describe your change"
+git push
+
+now all the steps ---------------->
+cd /d "F:\YourNewFolder"
+git init
+echo "# My Project" > README.md
+git add .
+git commit -m "Initial commit"
+git remote add origin https://github.com/your-username/your-repo-name.git
+git branch -M main
+git push -u origin main
+
